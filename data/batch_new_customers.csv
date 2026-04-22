@@ -1,0 +1,11 @@
+age,gender,income,tenure_months,contract_type,payment_method,monthly_usage_hours,login_frequency,features_used,avg_session_duration_min,support_tickets,satisfaction_score,complaints,monthly_charges,total_charges
+34,Female,38048,35,Month-to-month,Mailed check,1.0,6,13,3.8,7,7,0,116.69,4366.21
+20,Female,101666,42,One year,Credit card,18.8,37,2,14.6,3,9,0,58.82,2625.63
+47,Male,40747,27,Month-to-month,Mailed check,15.1,11,13,6.0,6,5,4,72.16,4180.41
+32,Female,30704,37,One year,Mailed check,21.4,35,11,21.0,9,2,6,66.68,243.8
+41,Male,80306,46,Two year,Mailed check,1.4,32,10,41.9,8,7,7,115.04,4250.53
+21,Male,33725,17,Month-to-month,Electronic check,65.7,6,14,59.4,3,4,3,33.96,4178.44
+24,Male,111794,41,Two year,Mailed check,10.4,19,15,9.6,0,8,3,93.46,288.02
+58,Female,36229,17,Two year,Mailed check,2.0,19,5,13.6,7,2,4,63.77,702.25
+39,Male,108765,18,Two year,Electronic check,90.3,34,2,8.1,6,10,3,26.23,127.76
+51,Male,67648,32,Month-to-month,Electronic check,49.3,7,2,2.9,6,5,4,58.71,342.18

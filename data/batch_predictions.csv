@@ -1,0 +1,11 @@
+age,tenure_months,contract_type,satisfaction_score,monthly_charges,predicted_churn,churn_probability,risk_level
+34,35,Month-to-month,7,116.69,1,0.5378,Medium
+20,42,One year,9,58.82,0,0.1188,Low
+47,27,Month-to-month,5,72.16,0,0.4126,Medium
+32,37,One year,2,66.68,0,0.4433,Medium
+41,46,Two year,7,115.04,0,0.267,Low
+21,17,Month-to-month,4,33.96,0,0.3656,Low
+24,41,Two year,8,93.46,0,0.1368,Low
+58,17,Two year,2,63.77,0,0.4524,Medium
+39,18,Two year,10,26.23,0,0.1398,Low
+51,32,Month-to-month,5,58.71,0,0.4552,Medium
